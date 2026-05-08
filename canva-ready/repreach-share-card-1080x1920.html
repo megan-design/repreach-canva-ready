@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>RepReach Share Card — Instagram Story 1080x1920</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html {
+    width: 1080px;
+    height: 1920px;
+  }
+
+  body {
+    width: 1080px;
+    height: 1920px;
+    max-width: 1080px;
+    max-height: 1920px;
+    overflow: hidden;
+    font-family: 'Source Sans 3', sans-serif;
+  }
+
+  .card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1080px;
+    height: 1920px;
+    background: #F5F0E8;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  .top-bar {
+    height: 10px;
+    width: 1080px;
+    background: linear-gradient(90deg, #C9973A 0%, #e8b84b 50%, #C9973A 100%);
+    flex-shrink: 0;
+  }
+
+  .card-header {
+    width: 1080px;
+    background: #1B2A4A;
+    padding: 52px 80px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+  }
+
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .logo span { color: #C9973A; }
+
+  .header-tag {
+    font-size: 1.1rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+    font-weight: 500;
+  }
+
+  .card-body {
+    flex: 1;
+    width: 1080px;
+    display: flex;
+    flex-direction: column;
+    padding: 90px 80px 70px;
+  }
+
+  .seal {
+    width: 110px;
+    height: 110px;
+    border: 3px solid rgba(27,42,74,0.18);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.2rem;
+    margin-bottom: 52px;
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  .seal::after {
+    content: '';
+    position: absolute;
+    inset: 8px;
+    border: 1px solid rgba(27,42,74,0.1);
+    border-radius: 50%;
+  }
+
+  .headline {
+    font-family: 'Playfair Display', serif;
+    font-size: 6.8rem;
+    font-weight: 700;
+    color: #1B2A4A;
+    line-height: 1.0;
+    letter-spacing: -1.5px;
+    margin-bottom: 18px;
+  }
+
+  .headline em {
+    font-style: italic;
+    color: #C9973A;
+  }
+
+  .sub-headline {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 2rem;
+    color: rgba(27,42,74,0.45);
+    margin-bottom: 60px;
+  }
+
+  .divider {
+    width: 90px;
+    height: 4px;
+    background: #C9973A;
+    margin-bottom: 60px;
+    flex-shrink: 0;
+  }
+
+  .rep-box {
+    background: #1B2A4A;
+    border-radius: 20px;
+    padding: 34px 44px;
+    margin-bottom: 30px;
+    flex-shrink: 0;
+  }
+
+  .rep-label {
+    font-size: 1.1rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+    margin-bottom: 10px;
+    font-weight: 500;
+  }
+
+  .rep-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: #fff;
+  }
+
+  .issue-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(27,42,74,0.07);
+    border: 2px solid rgba(27,42,74,0.13);
+    border-radius: 60px;
+    padding: 16px 34px;
+    font-size: 1.5rem;
+    color: #1B2A4A;
+    font-weight: 500;
+    align-self: flex-start;
+  }
+
+  .issue-pill-icon { font-size: 1.8rem; }
+
+  .spacer { flex: 1; }
+
+  .urge-block { margin-bottom: 60px; }
+
+  .urge-text {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 2rem;
+    color: rgba(27,42,74,0.6);
+    line-height: 1.5;
+    margin-bottom: 30px;
+    border-left: 5px solid #C9973A;
+    padding-left: 28px;
+  }
+
+  .sequence {
+    display: flex;
+    align-items: center;
+    padding-left: 4px;
+  }
+
+  .seq-step {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1B2A4A;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .seq-dot {
+    width: 8px;
+    height: 8px;
+    background: #C9973A;
+    border-radius: 50%;
+    margin: 0 18px;
+    flex-shrink: 0;
+  }
+
+  .seq-step.highlight { color: #C9973A; }
+
+  .card-footer {
+    border-top: 2px solid rgba(27,42,74,0.08);
+    padding-top: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+  }
+
+  .footer-url {
+    font-size: 1.5rem;
+    color: rgba(27,42,74,0.4);
+  }
+
+  .footer-url strong {
+    color: #C9973A;
+    font-weight: 600;
+  }
+
+  .action-badge {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.4rem;
+    color: rgba(27,42,74,0.45);
+    font-weight: 500;
+  }
+
+  .badge-dot {
+    width: 14px;
+    height: 14px;
+    background: #C9973A;
+    border-radius: 50%;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top-bar"></div>
+
+  <div class="card-header">
+    <div class="logo">Rep<span>Reach</span></div>
+    <div class="header-tag">Civic Action</div>
+  </div>
+
+  <div class="card-body">
+    <div class="seal">🏛️</div>
+
+    <div class="headline">I made my<br><em>voice</em> heard.</div>
+    <div class="sub-headline">Democracy doesn't wait.</div>
+
+    <div class="divider"></div>
+
+    <div class="rep-box">
+      <div class="rep-label">I contacted</div>
+      <div class="rep-name">Sen. Maria Cantwell</div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="issue-pill">
+      <span class="issue-pill-icon">🌿</span>
+      Environmental Policy
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="urge-block">
+      <div class="urge-text">Democracy works when we do.</div>
+      <div class="sequence">
+        <div class="seq-step">Tap</div>
+        <div class="seq-dot"></div>
+        <div class="seq-step highlight">Script</div>
+        <div class="seq-dot"></div>
+        <div class="seq-step">Call</div>
+        <div class="seq-dot"></div>
+        <div class="seq-step">Done</div>
+      </div>
+    </div>
+
+    <div class="card-footer">
+      <div class="footer-url">Download at <strong>repreach.app</strong></div>
+      <div class="action-badge">
+        <div class="badge-dot"></div>
+        Action Logged
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
